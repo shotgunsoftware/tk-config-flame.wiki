@@ -1,5 +1,8 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.1
+Addressed some case sensitivity issues with two template definitions.
+
 # v1.1.0
 Updated the flame config to match updates in the default config.
 
@@ -8,6 +11,8 @@ Minor updates to copy and metadata.
 
 # v1.0.0
 Our first official release.
+
+
 
 
 
