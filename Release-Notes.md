@@ -8,6 +8,14 @@ Updated with the latest Flame Exporter release.
 
 
 
+# v1.1.8
+Updated with the latest Flame Exporter release.
+
+*Details:*
+
+
+
+
 # v1.1.7
 Updated to use latest Flame app and engine versions.
 
@@ -37,6 +45,8 @@ Minor updates to copy and metadata.
 
 # v1.0.0
 Our first official release.
+
+
 
 
 
