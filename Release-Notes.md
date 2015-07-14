@@ -1,5 +1,13 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.0
+Flame publish paths from nuke always written out in Linux format.
+
+*Details:*
+
+Uses the new platform parameter in apply_fields (introduced in core 16.15) to ensure that paths written out into the open clip xml file (as part of the nuke export) are written as linux paths regardless of platform. This ensures that Flame understands them and can process them correctly, even if the nuke session was running on for example windows.
+
+
 # v1.1.9
 Fixed some minor issues inside the Flame defaul config
 
@@ -37,6 +45,8 @@ Minor updates to copy and metadata.
 
 # v1.0.0
 Our first official release.
+
+
 
 
 
