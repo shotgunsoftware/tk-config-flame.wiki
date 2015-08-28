@@ -1,5 +1,8 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.2
+Updates tk-nuke-writenode version and settings.
+
 # v1.2.1
 Updates to Photoshop engine version and settings.
 
@@ -48,7 +51,6 @@ Minor updates to copy and metadata.
 
 # v1.0.0
 Our first official release.
-
 
 
 
