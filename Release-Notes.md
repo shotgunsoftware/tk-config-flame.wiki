@@ -1,5 +1,10 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.0
+**2015-Oct-05**
+
+Updated to the latest app and engine versions with a view to support Flame 2016 Extension 1.
+
 # v1.3.0
 **2015-Sep-30**
 
@@ -56,6 +61,8 @@ Minor updates to copy and metadata.
 
 # v1.0.0
 Our first official release.
+
+
 
 
 
