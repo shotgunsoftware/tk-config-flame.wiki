@@ -1,5 +1,10 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.5.0
+**2015-Nov-04**
+
+Bumps Hiero to 9.0 and uses the new tk-nuke engine, plus all associated apps.
+
 # v1.4.3
 **2015-Oct-06**
 
