@@ -1,9 +1,9 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
-# v1.5.1
+# v1.5.2
 **2015-Nov-04**
 
-Adds deferred folder creation and bumps Hiero to 9.0 and uses the new tk-nuke engine, plus all associated apps.
+Adds deferred folder creation and bumps Hiero to 9.0 and uses the new tk-nuke engine, plus all associated apps. Bumps tk-core to 0.16.31.
 
 # v1.4.3
 **2015-Oct-06**
