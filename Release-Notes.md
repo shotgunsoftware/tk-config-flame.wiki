@@ -1,5 +1,20 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.6.0
+**2015-Nov-23**
+
+Flame 2016.1 proxy support, flame on mac and batch mode for shots 
+
+*Details:*
+
+- Introduces an upgraded engine which supports the new proxy settings for flame 2016.1.
+- Handles flame in batch mode when launched from a Shot.
+- The configuration adds paths for flame on mac
+- Added flame launchers to the shell engine
+- The configuration bumps the default version to Flame 2016 Ext 1 SP 1
+- Config updated to latest versions of apps
+
+
 # v1.5.2
 **2015-Nov-04**
 
@@ -81,6 +96,8 @@ Minor updates to copy and metadata.
 
 # v1.0.0
 Our first official release.
+
+
 
 
 
