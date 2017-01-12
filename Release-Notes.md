@@ -3,7 +3,7 @@ Welcome to the release notes for this Configuration. Below you will find an over
 # v1.10.7
 **2017-Jan-12**
 
-I needed it to build a package for 2018!
+Updated with latest engines and apps.
 
 # v1.10.6
 **2016-Dec-06**
